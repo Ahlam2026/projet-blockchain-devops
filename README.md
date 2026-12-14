@@ -22,5 +22,5 @@ npx hardhat test
 Secrets GitHub requis : `SEPOLIA_RPC_URL` et `PRIVATE_KEY` (portefeuille de test uniquement).
 
 ## Preuve de déploiement
-- Adresse du contrat : `[ADRESSE]`
-- Etherscan : https://sepolia.etherscan.io/address/[ADRESSE]
+- Adresse du contrat : `0xFa936E8335Da5b7CcDE2815065d89D679CeD2bDC`
+- Etherscan : https://sepolia.etherscan.io/address/0xFa936E8335Da5b7CcDE2815065d89D679CeD2bDC
